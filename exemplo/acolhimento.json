@@ -1,0 +1,30 @@
+{
+  "nome_lembrado": "Dona Aurora (fictícia)",
+  "data_perda": "2026-09-18",
+  "data_referencia": "2026-12-16",
+  "memorias": [
+    {
+      "titulo": "O bolo de laranja",
+      "data": "2019-05-12",
+      "texto": "Receita no caderno azul.",
+      "etiquetas": [
+        "família"
+      ]
+    }
+  ],
+  "rede_apoio": [
+    {
+      "nome": "Marina (fictícia)",
+      "relacao": "irmã",
+      "como_ajuda": "companhia aos domingos",
+      "contato": "marina@exemplo.invalid"
+    }
+  ],
+  "rituais": [
+    {
+      "nome": "Chá das 17h",
+      "frequencia": "sextas",
+      "descricao": "Foto e dez minutos de lembrança."
+    }
+  ]
+}
